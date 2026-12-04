@@ -48,8 +48,12 @@
 <section>
 <h2>Creating a photo with OpenAI</h2>
 <p>When you choose to create a photo and give permission to send your content, Memora’s server receives the two selected photos and scene instructions. If you choose a custom scene, its instructions include the memory description you enter. The server sends this content to OpenAI’s image editing API, a third-party AI service, to create your photo. OpenAI may process this content outside Türkiye.</p>
-<p>Memora’s photo service holds the source photos and description in memory while processing the request. It can record a verification digest calculated from the content (a hash), the request ID, selected theme, status, and timestamps to avoid processing the same request twice. A server copy of the generated image is available for recovery for 24 hours and is deleted after it expires. Credit and generation transaction records are independent of the image recovery period.</p>
+<p>Memora’s cloud function processes the source photos and description in memory while handling your request. It can record a verification digest calculated from the content (a hash), the request ID, selected theme, status, and timestamps to avoid processing the same request twice. A server copy of the generated image is available for recovery for 24 hours and is deleted after it expires. Credit and generation transaction records are independent of the image recovery period.</p>
 <p>By default, OpenAI excludes API content from model training. OpenAI’s standard abuse monitoring logs may retain content, including photos and prompts, for up to 30 days. Longer retention can apply for legal or safety reasons or when an image is flagged for manual review. See OpenAI’s API data controls for current details.</p>
+</section>
+<section>
+<h2>Cloud hosting</h2>
+<p>Memora uses Supabase for cloud hosting. The Memora project’s primary data storage is in Frankfurt, Germany. In this project, Memora stores account-linked purchase and usage records and a temporary copy of the generated photo for recovery.</p>
 </section>
 <section>
 <h2>Apple purchases and credit balance</h2>

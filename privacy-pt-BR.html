@@ -48,8 +48,12 @@
 <section>
 <h2>Como criar uma foto com a OpenAI</h2>
 <p>Quando você decide criar uma foto e autoriza o envio do conteúdo, o servidor do Memora recebe as duas fotos selecionadas e as instruções da cena. Se você escolher uma cena personalizada, as instruções incluem a descrição da memória que você digitou. O servidor envia esse conteúdo para a API de edição de imagens da OpenAI, um serviço de IA de terceiros, para criar sua foto. A OpenAI pode processar esse conteúdo fora da Turquia.</p>
-<p>O serviço de fotos do Memora mantém as fotos originais e a descrição na memória enquanto processa a solicitação. Para evitar o processamento em duplicidade, o serviço pode registrar um código de verificação calculado a partir do conteúdo (um hash), o identificador da solicitação, o tema selecionado, o status e a data e hora dos eventos. Uma cópia da imagem gerada fica disponível no servidor por 24 horas para recuperação e é excluída após esse prazo. Os registros de transações de créditos e de geração têm prazos independentes do período de recuperação da imagem.</p>
+<p>A função na nuvem do Memora processa as fotos originais e a descrição na memória enquanto atende à sua solicitação. Para evitar o processamento em duplicidade, o serviço pode registrar um código de verificação calculado a partir do conteúdo (um hash), o identificador da solicitação, o tema selecionado, o status e a data e hora dos eventos. Uma cópia da imagem gerada fica disponível no servidor por 24 horas para recuperação e é excluída após esse prazo. Os registros de transações de créditos e de geração têm prazos independentes do período de recuperação da imagem.</p>
 <p>Por padrão, a OpenAI não usa o conteúdo da API para treinar seus modelos. Os registros padrão de monitoramento de abusos da OpenAI podem reter conteúdo, incluindo fotos e instruções, por até 30 dias. A retenção pode ser mais longa por motivos legais ou de segurança ou quando uma imagem é sinalizada para análise manual. Consulte os controles de dados da API da OpenAI para informações atualizadas.</p>
+</section>
+<section>
+<h2>Hospedagem na nuvem</h2>
+<p>O Memora usa a Supabase para hospedagem na nuvem. O armazenamento principal dos dados do projeto Memora fica em Frankfurt, na Alemanha. Nesse projeto, o Memora armazena registros de compra e uso vinculados à conta e uma cópia temporária da foto gerada para recuperação.</p>
 </section>
 <section>
 <h2>Compras pela Apple e saldo de créditos</h2>

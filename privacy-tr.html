@@ -48,8 +48,12 @@
 <section>
 <h2>OpenAI ile fotoğraf oluşturma</h2>
 <p>Fotoğraf oluşturmayı seçip gönderime izin verdiğinde Memora sunucusu iki seçili fotoğrafı ve sahne talimatını alır. Kendi Anım’ı kullanırsan talimata yazdığın anı tarifi de eklenir. Sunucu bu içerikleri yeni fotoğrafı oluşturmak için üçüncü taraf yapay zekâ hizmeti OpenAI’nin görsel düzenleme API’sine iletir. OpenAI işlemi Türkiye dışında gerçekleştirebilir.</p>
-<p>Memora’nın fotoğraf hizmeti kaynak fotoğrafları ve tarif metnini işlem sırasında bellekte tutar. Aynı isteğin tekrar işlenmesini önlemek için içerikten hesaplanan bir doğrulama özeti (hash) ile üretim kimliği, seçilen tema, durum ve zaman bilgileri kayda girebilir. Üretilen görselin sunucudaki kurtarma kopyası 24 saat erişilebilir ve süresi dolduğunda silinir. Kredi ve üretim işlem kayıtları bu görselin kurtarma süresinden bağımsızdır.</p>
+<p>Memora’nın bulut işlevi, istek işlenirken kaynak fotoğrafları ve tarif metnini bellekte işler. Aynı isteğin tekrar işlenmesini önlemek için içerikten hesaplanan bir doğrulama özeti (hash) ile üretim kimliği, seçilen tema, durum ve zaman bilgileri kayda girebilir. Üretilen görselin sunucudaki kurtarma kopyası 24 saat erişilebilir ve süresi dolduğunda silinir. Kredi ve üretim işlem kayıtları bu görselin kurtarma süresinden bağımsızdır.</p>
 <p>OpenAI, API içeriğini varsayılan olarak model eğitimine dahil etmez. OpenAI’nin standart kötüye kullanım denetimi kayıtları, fotoğraf ve istem dahil içeriği 30 güne kadar saklayabilir. Yasal yükümlülükler, güvenlik veya şüpheli görsellerin elle incelenmesi gibi durumlarda daha uzun süre uygulanabilir. Güncel ayrıntılar OpenAI’nin API veri kontrollerinde yer alır.</p>
+</section>
+<section>
+<h2>Bulut barındırma</h2>
+<p>Memora, bulut barındırması için Supabase kullanır. Memora projesinin birincil veri depolama bölgesi Almanya’nın Frankfurt kentindedir. Memora, bu projede hesabınla ilişkili satın alma ve kullanım kayıtlarını ve oluşturulan fotoğrafın kurtarma için geçici bir kopyasını saklar.</p>
 </section>
 <section>
 <h2>Apple satın alımları ve kredi bakiyesi</h2>

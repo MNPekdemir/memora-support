@@ -48,8 +48,12 @@
 <section>
 <h2>Création d’une photo avec OpenAI</h2>
 <p>Lorsque vous choisissez de créer une photo et autorisez l’envoi de votre contenu, le serveur de Memora reçoit les deux photos sélectionnées et les instructions de la scène. Si vous choisissez une scène personnalisée, ces instructions incluent la description du souvenir que vous saisissez. Le serveur envoie ce contenu à l’API de retouche d’images d’OpenAI, un service d’IA tiers, pour créer votre photo. OpenAI peut traiter ce contenu hors de Türkiye.</p>
-<p>Le service photo de Memora conserve les photos sources et la description en mémoire pendant le traitement de la demande. Il peut enregistrer une empreinte de vérification calculée à partir du contenu (un hachage), l’identifiant de la demande, le thème choisi, l’état et les horodatages pour éviter de traiter deux fois la même demande. Une copie de l’image générée est disponible sur le serveur à des fins de récupération pendant 24 heures et est supprimée après expiration. Les enregistrements relatifs aux opérations sur les crédits et à la création de photos sont indépendants de la durée de récupération de l’image.</p>
+<p>La fonction cloud de Memora traite les photos sources et la description en mémoire pendant le traitement de votre demande. Il peut enregistrer une empreinte de vérification calculée à partir du contenu (un hachage), l’identifiant de la demande, le thème choisi, l’état et les horodatages pour éviter de traiter deux fois la même demande. Une copie de l’image générée est disponible sur le serveur à des fins de récupération pendant 24 heures et est supprimée après expiration. Les enregistrements relatifs aux opérations sur les crédits et à la création de photos sont indépendants de la durée de récupération de l’image.</p>
 <p>Par défaut, OpenAI exclut le contenu transmis via l’API de l’entraînement de ses modèles. Les journaux standard de surveillance des abus d’OpenAI peuvent conserver du contenu, dont des photos et des instructions, pendant 30 jours au maximum. Une conservation plus longue peut s’appliquer pour des motifs juridiques ou de sécurité, ou si une image est signalée pour un examen manuel. Consultez les informations sur les contrôles des données de l’API d’OpenAI pour en savoir plus.</p>
+</section>
+<section>
+<h2>Hébergement dans le cloud</h2>
+<p>Memora utilise Supabase pour son hébergement dans le cloud. Le stockage principal des données du projet Memora se trouve à Francfort, en Allemagne. Memora y conserve les données d’achat et d’utilisation liées au compte ainsi qu’une copie temporaire de la photo générée à des fins de récupération.</p>
 </section>
 <section>
 <h2>Achats Apple et solde de crédits</h2>
